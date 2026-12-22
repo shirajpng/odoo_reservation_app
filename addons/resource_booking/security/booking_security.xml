@@ -1,0 +1,30 @@
+<odoo>
+
+    <!-- Manager Group -->
+    <record id="group_booking_manager" model="res.groups">
+        <field name="name">Booking Manager</field>
+        <field name="implied_ids"
+               eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <!-- Employees can access their own bookings -->
+    <record id="rule_booking_user" model="ir.rule">
+        <field name="name">Users: Own Bookings</field>
+        <field name="model_id" ref="model_booking"/>
+        <field name="domain_force">
+            [('user_id', '=', user.id)]
+        </field>
+        <field name="groups"
+               eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <!-- Managers can access all bookings -->
+    <record id="rule_booking_manager" model="ir.rule">
+        <field name="name">Managers: All Bookings</field>
+        <field name="model_id" ref="model_booking"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups"
+               eval="[(4, ref('group_booking_manager'))]"/>
+    </record>
+
+</odoo>

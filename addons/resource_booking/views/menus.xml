@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Main Application Menu -->
+    <menuitem 
+        id="menu_reservation_root"
+        name="Resource Booking"
+        sequence="10"
+    />
+
+    <!-- Bookings Menu -->
+    <menuitem
+        id="menu_bookings"
+        name="Bookings"
+        parent="menu_reservation_root"
+        action="action_booking"
+        sequence="5"
+    />
+
+    <!-- Resources Menu -->
+    <menuitem
+        id="menu_resources"
+        name="Resources"
+        parent="menu_reservation_root"
+        action="action_resource"
+        sequence="10"
+    />
+
+</odoo>

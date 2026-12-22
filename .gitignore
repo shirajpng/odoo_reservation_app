@@ -1,0 +1,13 @@
+.env
+odoo.conf
+
+__pycache__/
+*.pyc
+*.pyo
+
+.vscode/
+.idea/
+.DS_Store
+
+*.log
+*.bak

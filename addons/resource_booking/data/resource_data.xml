@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="default_meeting_room" model="resource">
+            <field name="name">Meeting Room A</field>
+            <field name="type">room</field>
+            <field name="description">Main meeting room</field>
+            <!-- <field name="quantity">1</field> -->
+            <field name="max_booking_duration">2</field>
+            <field name="status" eval="True"/>
+        </record>
+
+        <record id="default_projector" model="resource">
+            <field name="name">Projector A</field>
+            <field name="type">equipment</field>
+            <field name="description">Shared office projector</field>
+            <!-- <field name="quantity">1</field> -->
+            <field name="max_booking_duration">1</field>
+            <field name="status" eval="True"/>
+        </record>
+    </data>
+</odoo>
