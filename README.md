@@ -77,6 +77,33 @@ addons/resource_booking/
 |__ __manifest__.py
 ```
 
+## Testing
+
+Manual testing were implemented for following:
+- CRUD operation tests.
+- Model Validation tests.
+- Overlapping time.
+- Access control test.
+- Calender update test.
+- Chatters feature test.
+- Cron test. (Automatic and Manual both tested)
+
+Automated tests were implemented using Odoo's TransactionCase framework in tests/test_booking.py.
+
+The test suite covers:
+- Successful creation of valid bookings.
+- Rejection of invalid booking time ranges.
+- Prevention of overlapping bookings for the same resource.
+
+Tests are executed in a separate PostgreSQL database (booking_test_db) to avoid affecting development data.
+
+To run the automated tests:
+```
+docker compose stop odoo
+docker compose run --rm odoo odoo -d booking_test_db -u resource_booking --test-enable --test-tags /resource_booking --stop-after-init --no-http
+docker compose up -d odoo
+```
+
 ## Future Improvements
 
 - Two-way Calendar synchronization.
