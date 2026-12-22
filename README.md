@@ -62,7 +62,7 @@ A standalone Odoo module that allows internal users to reserve shared resources,
 4. Open `http://localhost:8069`.
 5. Create the `booking_db` database.
 6. Activate developer mode and update the Apps List.
-7. Install the Resource Booking module.
+7. Install the Book Resources module.
 8. Assign the Booking Manager group to authorized users.
 
 ## Project Structure
